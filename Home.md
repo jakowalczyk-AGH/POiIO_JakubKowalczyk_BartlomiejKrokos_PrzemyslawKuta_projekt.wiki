@@ -1,0 +1,1 @@
+Welcome to the POiIO_JakubKowalczyk_BartlomiejKrokos_PrzemyslawKuta_projekt wiki!
