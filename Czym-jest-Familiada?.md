@@ -11,7 +11,8 @@ W grze biorą udział dwie drużyny. Tradycyjnie są to członkowie jednej rodzi
 Rozgrywka dzieli się na rundy standardowe oraz finał. 
 
 ### **Rundy standardowe**
-W rundach standardowych obowiązują następujące zasady: 
+W rundach standardowych obowiązują następujące zasady:
+
 **Pojedynek przy pulpicie (Face-off):** Każda runda rozpoczyna się od podejścia do pulpitu po jednym przedstawicielu z każdej drużyny. Prowadzący czyta pytanie. Kto pierwszy wciśnie przycisk (tzw. "grzybek"), zyskuje prawo odpowiedzi. Jeśli poda najwyżej punktowaną odpowiedź (najpopularniejszą wśród ankietowanych), jego drużyna przejmuje grę. Jeśli odpowiedź jest niżej punktowana, przeciwnik może podać swoją propozycję. Drużyna tego, kto odgadł wyżej punktowaną odpowiedź, decyduje, czy chce grać, czy oddaje grę przeciwnikom (zazwyczaj grają sami). 
 
 **Odkrywanie tablicy:** Drużyna, która przejęła grę, odpowiada po kolei na to samo pytanie (odpytywani są kolejni członkowie drużyny). Nie mogą się ze sobą naradzać. Jeśli odpowiedź znajduje się na tablicy, zostaje odkryta, a punkty trafiają do puli rundy. Jeśli uczestnik poda odpowiedź, której nie ma na tablicy (lub nie zdąży odpowiedzieć), drużyna otrzymuje błąd (tzw. krzyżyk – „X”). 
