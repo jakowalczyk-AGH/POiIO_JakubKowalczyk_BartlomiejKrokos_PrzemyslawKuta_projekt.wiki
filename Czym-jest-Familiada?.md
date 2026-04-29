@@ -1,5 +1,6 @@
 # **Czym jest Familiada?**
 **Familiada** - popularny polski teleturniej (oparty na amerykańskim formacie „Family Feud”), emitowany od 1994 roku. Prowadzony jest niezmiennie przez Karola Strasburgera.
+
 Głównym założeniem gry nie jest sprawdzanie wiedzy encyklopedycznej, ale odgadywanie odpowiedzi, jakich udzieliła wcześniej grupa 100 ankietowanych osób na zadane pytania (np. „Więcej niż jedno zwierzę to...”). Wygrywa drużyna, która zgromadzi najwięcej punktów za trafne odpowiedzi i awansuje do finału.
 
 ## **Format**
