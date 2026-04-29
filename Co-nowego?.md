@@ -1,4 +1,4 @@
-# **Pomysły na modyfikację programu**
+# **Pomysły na modyfikację programu (opcjonalne - w zależności od zaawansowania projektu**
 ## **Koła ratunkowe**
 - **Telefon do przyjaciela:** Odsłania pierwszą literę wybranej odpowiedzi.
 - **Tarcza:** Usuwa jeden krzyżyk z puli drużyny.
