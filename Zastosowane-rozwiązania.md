@@ -4,13 +4,16 @@
 ## Jak działa JSON?
 JSON opiera się na dwóch podstawowych koncepcjach:
 
-**Obiekty:** Zbiór par klucz-wartość otoczony nawiasami klamrowymi, gdzie klucz jest ciągiem znaków (stringiem) otoczonym podwójnym cudzysłowem, a wartość może być dowolnym dozwolonym typem danych. \n
+**Obiekty:** Zbiór par klucz-wartość otoczony nawiasami klamrowymi, gdzie klucz jest ciągiem znaków (stringiem) otoczonym podwójnym cudzysłowem, a wartość może być dowolnym dozwolonym typem danych. 
+
 Przykład: {"imie": "Marek", "wiek": 25}
 
-**Tablice:** Uporządkowane listy wartości otoczone nawiasami kwadratowymi. Wartości mogą być dowolnego typu (nawet mieszane) i oddzielone przecinkami. \n
+**Tablice:** Uporządkowane listy wartości otoczone nawiasami kwadratowymi. Wartości mogą być dowolnego typu (nawet mieszane) i oddzielone przecinkami. 
+
 Przykład: ["czerwony", "zielony", "niebieski"] lub [1, 2, {"imie": "Marek"}
 
 **WAŻNE:** Typy można ze sobą łączyć (patrz drugi przykład w Tablicach)
+
 ## Jakie typy danych obsługuje JSON?
 JSON pozwala na następujące typy danych:
 **String (ciąg znaków)** - zawsze w podwójnym cudzysłowie,
