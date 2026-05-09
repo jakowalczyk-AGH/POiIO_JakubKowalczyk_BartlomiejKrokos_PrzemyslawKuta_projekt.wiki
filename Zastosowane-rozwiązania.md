@@ -12,22 +12,22 @@ Przykład: {"imie": "Marek", "wiek": 25}
 
 Przykład: ["czerwony", "zielony", "niebieski"] lub [1, 2, {"imie": "Marek"}
 
-**WAŻNE:** Typy można ze sobą łączyć (patrz drugi przykład w Tablicach)
+**WAŻNE:** Typy można ze sobą łączyć (patrz drugi przykład w Tablicach).
 
 ## Jakie typy danych obsługuje JSON?
 JSON pozwala na następujące typy danych:
 
-**String (ciąg znaków)** - zawsze w podwójnym cudzysłowie,
+**String (ciąg znaków)** - zawsze w podwójnym cudzysłowie.
 
-Liczba - może być całkowita lub zmiennoprzecinkowa. Format nie rozróżnia typów _int_, _double_, _float_ itd.
+**Liczba** - może być całkowita lub zmiennoprzecinkowa. Format nie rozróżnia typów _int_, _double_, _float_ itd.
 
-**Obiekt** - opisany wyżej
+**Obiekt** - opisany wyżej.
 
-**Tablica** - opisana wyżej
+**Tablica** - opisana wyżej.
 
-**Boolean (wartość logiczna)** - _true_ lub _false_
+**Boolean (wartość logiczna)** - _true_ lub _false_.
 
-**Null** - wartość oznaczająca _nic_
+**Null** - wartość oznaczająca _nic_.
 
 ## Czego nie obsługuje JSON?
 JSON nie pozwala na użycie funkcji, dat, wartości _undefined_ ani komentarzy
@@ -37,7 +37,8 @@ JSON nie pozwala na użycie funkcji, dat, wartości _undefined_ ani komentarzy
 **Szybkość przetwarzania:** Przeglądarki potrafią szybko i wydajnie przetworzyć JSON na obiekty JavaScript
 
 **Czytelność:** JSON jest bardzo naturalny w czytaniu i pisaniu dla człowieka, składnia jest przystępna, a hierarchia obiektów ułatwia rozumienie danych
-**Jak implementuje się JSON-a?
+
+## Jak implementuje się JSON-a?
 C++ nie powiada wbudowanej obsługi JSON-a, dlatego musimy zaimplementować zewnętrzną bibliotekę - w naszym projekcie korzystamy z nlohmann/json. Jej implementacja jest bardzo prosta - wystarczy pobrać plik json.hpp, wrzucić go do projektu, a następnie dodać w kodzie _**#include "json.hpp"**_. Następnie należy wczytać nasz plik JSON do programu i możemy korzystać z naszych przygotowanych plików :)
  ## Dlaczego JSON?
 JSON wygrywa z plikami .txt na wielu płaszczyznach:
