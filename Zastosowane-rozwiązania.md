@@ -32,7 +32,7 @@ JSON pozwala na następujące typy danych:
 ## Czego nie obsługuje JSON?
 JSON nie pozwala na użycie funkcji, dat, wartości _undefined_ ani komentarzy.
 
-## Skąd wzięła się popularność JSON-a?
+## Skąd wzięła się popularność formatu JSON?
 **Zwięzłość:** JSON pozwala na zdecydowanie szybszy transfer przez sieć i przez swój format pliki mają mniejszy rozmiar niż XML.
 
 **Szybkość przetwarzania:** Przeglądarki potrafią szybko i wydajnie przetworzyć JSON na obiekty JavaScript.
