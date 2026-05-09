@@ -30,13 +30,14 @@ JSON pozwala na następujące typy danych:
 **Null** - wartość oznaczająca _nic_.
 
 ## Czego nie obsługuje JSON?
-JSON nie pozwala na użycie funkcji, dat, wartości _undefined_ ani komentarzy
+JSON nie pozwala na użycie funkcji, dat, wartości _undefined_ ani komentarzy.
+
 ## Skąd wzięła się popularność JSON-a?
-**Zwięzłość:** JSON pozwala na zdecydowanie szybszy transfer przez sieć i przez swój format pliki mają mniejszy rozmiar niż XML
+**Zwięzłość:** JSON pozwala na zdecydowanie szybszy transfer przez sieć i przez swój format pliki mają mniejszy rozmiar niż XML.
 
-**Szybkość przetwarzania:** Przeglądarki potrafią szybko i wydajnie przetworzyć JSON na obiekty JavaScript
+**Szybkość przetwarzania:** Przeglądarki potrafią szybko i wydajnie przetworzyć JSON na obiekty JavaScript.
 
-**Czytelność:** JSON jest bardzo naturalny w czytaniu i pisaniu dla człowieka, składnia jest przystępna, a hierarchia obiektów ułatwia rozumienie danych
+**Czytelność:** JSON jest bardzo naturalny w czytaniu i pisaniu dla człowieka, składnia jest przystępna, a hierarchia obiektów ułatwia rozumienie danych.
 
 ## Jak implementuje się JSON-a?
 C++ nie powiada wbudowanej obsługi JSON-a, dlatego musimy zaimplementować zewnętrzną bibliotekę - w naszym projekcie korzystamy z nlohmann/json. Jej implementacja jest bardzo prosta - wystarczy pobrać plik json.hpp, wrzucić go do projektu, a następnie dodać w kodzie _**#include "json.hpp"**_. Następnie należy wczytać nasz plik JSON do programu i możemy korzystać z naszych przygotowanych plików :)
@@ -48,6 +49,6 @@ JSON wygrywa z plikami .txt na wielu płaszczyznach:
 **Rozszerzalność:** W pliku .txt chęć dodania czegokolwiek w środek pliku powoduje konieczność kompletnej zmiany kodu. W JSON-ie przez istnienie klas taki problem nie istnieje - program szuka konkretnego tekstu, a nie linijki, dlatego dodanie pary w środek pliku nic nie zmieni.
 **Hierarchia:** W naszym programie pytanie (obiekt nadrzędny) ma odpowiedzi (tablica podrzędna), które mają swój tekst i punktacje (obiekty zagnieżdżone w tablicy). Pliki .txt trzeba specjalnie formatować (np. oddzielać pytania znakami _#_, a odpowiedzi średnikami). JSON pozwala na grupowanie obiektów za pomocą tablic, co znacząco upraszcza strukturę kodu.
 
-**Typy danych:** Dane z plików .txt są czytanie jako typ znakowy (string), dlatego przykładowo liczbę _15_ program traktuje jako tekst, przez co potrzebne jest pisanie funkcji konwertujących stringi na odpowiednie typy danych. JSON rozróżnia typy danych (typ String jest podawany w cudzysłowach, typ Numer bez)
+**Typy danych:** Dane z plików .txt są czytanie jako typ znakowy (string), dlatego przykładowo liczbę _15_ program traktuje jako tekst, przez co potrzebne jest pisanie funkcji konwertujących stringi na odpowiednie typy danych. JSON rozróżnia typy danych (typ String jest podawany w cudzysłowach, typ Numer bez).
 
 **Walidacja:** Przez to, że JSON ma ściśle określoną składnię, w przypadku czeskiego błędu, tj. zapomnienie zamknięcia nawiasu lub cudzysłowu, program wykryje błąd i plik stanie się tzw. "invalid JSON", przez co łatwo jest wykryć błąd jeszcze przed skompilowaniem programu. Plik .txt zostanie przyjęty przez program za pewnik i w przypadku błędu program "wykrzaczy się" już w trakcie działania.
