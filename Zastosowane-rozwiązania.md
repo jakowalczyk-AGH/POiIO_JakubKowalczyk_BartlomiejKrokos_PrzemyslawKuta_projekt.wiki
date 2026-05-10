@@ -17,7 +17,7 @@ Przykład: ["czerwony", "zielony", "niebieski"] lub [1, 2, {"imie": "Marek"}
 ## Jakie typy danych obsługuje JSON?
 JSON pozwala na następujące typy danych:
 
-### Typy proste:
+### Typy proste
 
 **String (ciąg znaków)** - zawsze w podwójnym cudzysłowie.
 
@@ -27,7 +27,7 @@ JSON pozwala na następujące typy danych:
 
 **Null** - wartość oznaczająca _nic_.
 
-### Struktury danych:
+### Struktury danych
 
 **Obiekt** - opisany wyżej.
 
