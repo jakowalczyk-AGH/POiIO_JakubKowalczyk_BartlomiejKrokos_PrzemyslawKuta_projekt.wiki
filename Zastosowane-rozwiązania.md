@@ -17,17 +17,21 @@ Przykład: ["czerwony", "zielony", "niebieski"] lub [1, 2, {"imie": "Marek"}
 ## Jakie typy danych obsługuje JSON?
 JSON pozwala na następujące typy danych:
 
+### Typy proste:
+
 **String (ciąg znaków)** - zawsze w podwójnym cudzysłowie.
 
 **Liczba** - może być całkowita lub zmiennoprzecinkowa. Format nie rozróżnia typów _int_, _double_, _float_ itd.
 
-**Obiekt** - opisany wyżej.
-
-**Tablica** - opisana wyżej.
-
 **Boolean (wartość logiczna)** - _true_ lub _false_.
 
 **Null** - wartość oznaczająca _nic_.
+
+### Struktury danych:
+
+**Obiekt** - opisany wyżej.
+
+**Tablica** - opisana wyżej.
 
 ## Czego nie obsługuje JSON?
 JSON nie pozwala na użycie funkcji, dat, wartości _undefined_ ani komentarzy.
