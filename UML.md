@@ -4,4 +4,4 @@ https://app.diagrams.net/?src=about#G1r74B95m0MzGHZzAMuzRwDo1VFcGEgp1m#%7B%22pag
 
 ## Diagram klas:
 
-<img width="2120" height="3964" alt="mermaid-diagram-2026-06-07-134824" src="https://github.com/user-attachments/assets/e8aaa850-1800-47f8-8ac0-e912bdbf1a9c" />
+<img width="2120" height="2964" alt="mermaid-diagram-2026-06-07-134824" src="https://github.com/user-attachments/assets/e8aaa850-1800-47f8-8ac0-e912bdbf1a9c" />
